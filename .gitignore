@@ -1,0 +1,5 @@
+*.log
+run.log
+current_mode
+.DS_Store
+Thumbs.db

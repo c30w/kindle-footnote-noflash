@@ -1,0 +1,34 @@
+{
+	"items": [
+	{
+		"name": "Footnote No-Flash",
+		"priority": -100,
+		"items": [
+		{
+			"name": "1. Mode A: REAGL Flashless (Rec)",
+			"priority": 1,
+			"action": "/mnt/us/extensions/footnote-noflash/bin/apply_reagl.sh",
+			"exitmenu": true
+		},
+		{
+			"name": "2. Mode B: Fast Skip (No Pause)",
+			"priority": 2,
+			"action": "/mnt/us/extensions/footnote-noflash/bin/apply_fast.sh",
+			"exitmenu": true
+		},
+		{
+			"name": "3. Restore Stock Original",
+			"priority": 3,
+			"action": "/mnt/us/extensions/footnote-noflash/bin/restore.sh",
+			"exitmenu": true
+		},
+		{
+			"name": "4. Show Current Status",
+			"priority": 4,
+			"action": "/mnt/us/extensions/footnote-noflash/bin/status.sh",
+			"exitmenu": false
+		}
+		]
+	}
+	]
+}
